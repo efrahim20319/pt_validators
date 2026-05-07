@@ -1,0 +1,13 @@
+name: pt_validators
+description: >-
+  Validadores portugueses para NIF (Número de Identificação Fiscal) e
+  Cartão de Cidadão. Inclui validação de formato e dígito de controlo.
+version: 0.0.1
+homepage: https://github.com/efrahim20319/pt_validators
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dev_dependencies:
+  test: ^1.24.0
+  lints: ^6.0.0
