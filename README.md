@@ -78,6 +78,6 @@ print(CCValidator.isValid('123456780ZZ0'));  // true
 
 ## Additional information
 
-- Repositório: [github.com/efrahim20319/pt_validators](https://github.com/efrahim20319/pt_validators)
+- Pagina no pub.dev: [https://pub.dev/packages/pt_validators](https://pub.dev/packages/pt_validators)
 - Para reportar issues ou sugerir melhorias, abre um ticket no repositório GitHub.
 - Contribuições são bem-vindas via pull request.
